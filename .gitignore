@@ -1,0 +1,22 @@
+# 依赖包
+__pycache__/
+*.pyc
+
+# 测试文件
+*.xlsx
+*.txt
+
+# 临时文件
+temp_*
+
+# IDE相关
+.vscode/
+.idea/
+
+# 环境文件
+.env
+config.py
+
+# 前端依赖
+frontend/node_modules/
+frontend/dist/
